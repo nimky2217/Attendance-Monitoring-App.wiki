@@ -16,6 +16,10 @@ Features implemented in the app :
     ~ To store and manage the information regarding attendance
     ~ Few queries to retrieve desired data
 
+User Registration & attendance logging :
+    ~ User's device ID is stored at the first logging to avoid security issues
+    ~ Company Wifi's MAC address is hard coded for future checking while attendance is being logged
+
 - A calendar interface
     ~ code cloned from a git repository and modified as per requirements 
 
