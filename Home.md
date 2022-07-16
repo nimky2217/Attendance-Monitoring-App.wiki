@@ -21,7 +21,7 @@ User Registration & attendance logging :
     ~ Company Wifi's MAC address is hard coded for future checking while attendance is being logged
 
 - A calendar interface
-    ~ code cloned from a git repository and modified as per requirements 
+    ~ a calendar activity is added to showcase the monthly attendance
 
 - Circular Progress Bar 
     ~ For showing daily hours with interactive UI
